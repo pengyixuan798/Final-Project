@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 进一步缩小！我们将基准字号调至低于浏览器的默认 16px，实现全局 80% 的缩放 */
+html {
+    font-size: 14px; /* 移动端略微缩小 */
+}
+
+@media (min-width: 1024px) {
+    html {
+        font-size: 13px; /* 桌面端缩小至约 80% 大小 */
+    }
+}
+
+@media (min-width: 1440px) {
+    html {
+        font-size: 12px; /* 宽屏下进一步缩小至 75%！(你的控件尺寸现在看起来会非常精致小巧) */
+    }
+}
+
+body {
+    background-color: #f8f9fe;
+    color: #333;
+}
+
+
+.glass-card {
+    background: white;
+    border-radius: 2rem; /* 调整为更克制顺眼的圆角 */
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+/* 之前 style.css 里的其他样式保持不变，但可以适当调大 px/py */
+
+
+.gradient-header {
+    background: linear-gradient(to right, #8a2be2, #ff00ff);
+}
+
+
+.badge {
+    padding: 0.5rem 1rem;
+    background-color: #f3f4f6;
+    color: #4b5563;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+
+.social-icon {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 9999px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4b5563;
+    cursor: pointer;
+}
+
+.social-icon:hover {
+    background-color: #f9fafb;
+}
+
+
+.info-box {
+    padding: 1rem;
+    border-radius: 0.75rem;
+    border-width: 1px;
+}
+
+
+.status-box {
+    background-color: rgba(255, 247, 237, 0.5);
+    border: 1px solid #ffedd5;
+}
+
+.dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    background-color: #fb923c;
+    border-radius: 9999px;
+}
